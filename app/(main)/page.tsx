@@ -12,10 +12,9 @@ export default function Home() {
           <div className="flex-1 h-px bg-border-default" />
         </div>
         <p className="text-foreground/80 leading-7">
-          I work at Ortelius as a backend and infrastructure developer, with
-          frontend skills when needed. I&apos;ve been coding for 8 years. I&apos;m
-          passionate about building scalable systems and robust cloud
-          infrastructure.
+          I&apos;m a full-stack developer focused on backend systems and cloud
+          infrastructure. I work mainly with TypeScript and Node.js and build
+          frontends with React when the project calls for it.
         </p>
         <p className="mt-4 text-muted-foreground text-sm">
           In my free time, I enjoy music, art, cooking, and video games.
@@ -31,8 +30,8 @@ export default function Home() {
         <Company
           name="Ortelius"
           role="Backend & Infrastructure Developer"
-          period="Jun 2024 - Present"
-          description="I build backend services and manage cloud infrastructure, from scalable APIs to multi-tenant systems, focusing on reliability and performance."
+          period="Jun 2024 - Sep 2026"
+          description="I built backend services and APIs, worked on multi-tenant systems, and helped manage AWS infrastructure."
           technologies="Node.js, Python, Docker, and AWS"
         />
       </FadeInView>
